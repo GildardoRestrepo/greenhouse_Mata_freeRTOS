@@ -135,3 +135,7 @@ Decisiones que el agente no tomó solo (2026-11-09). Nada de esto bloquea la int
 5. **Compilador en este PC.** El agente intentó instalar uno en una carpeta temporal para revisar la sintaxis y el permiso fue denegado. Si instalas STM32CubeIDE aquí, puede compilar en cuanto llegue el proyecto base.
 6. **(2026-11-10) Resistencias de 220 Ω.** Hacen falta cuatro (tres del LED RGB y una del LED de riego) y la lista reducida compra dos: confirmar que ya hay otras dos.
 7. ~~**(2026-11-10) Precio de los jumpers.**~~ Resuelto: la compra completa costó $59.160.
+
+---
+## Enlaces
+[[reto_4_os|Reto 4 OS]]

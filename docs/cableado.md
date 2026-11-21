@@ -191,4 +191,5 @@ Van en el conector JTAG de 20 pines de la placa.
 La segunda de 100 kΩ de la lista de compras no hace falta en PC1: la de 10 kΩ del divisor ya lleva ese pin a GND.
 
 ## Enlaces
+[[reto_4_os|Reto 4 OS]]
 - [[propuesta]] · [[arquitectura]] · [[bom]] · [[pruebas]]

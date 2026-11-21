@@ -130,9 +130,10 @@ Si más adelante se monta una **bomba real, nunca directo al pin**: TIP122 con R
 | Mar 10 noche | Integración, prueba de 5 min, captura de preempción | ídem |
 | Mié 11 | Documento técnico + fotos/video + ensayo de demo | ídem |
 
-El reparto es una sugerencia: la idea es que cada uno sea dueño de módulos distintos para no pisarse (ver [[CLAUDE]]).
+El reparto es una sugerencia: la idea es que cada uno sea dueño de módulos distintos para no pisarse (ver `CLAUDE.md`).
 
 ---
 
 ## Enlaces
-- [[enunciado]] · [[arquitectura]] · [[CLAUDE]]
+[[reto_4_os|Reto 4 OS]]
+- [[enunciado]] · [[arquitectura]]

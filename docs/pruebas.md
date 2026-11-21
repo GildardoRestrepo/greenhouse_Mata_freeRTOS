@@ -47,3 +47,7 @@ Las líneas `SEN …` salen por UART cada 2 s con `SENSORS_LOG_READINGS = 1` (`a
 | P31 | Reconocer alarma | En ALARMA "suelo" (quitar AO), pulsar K1; reconectar AO y pulsar K1 | Primer K1: solo un bip, sigue en ALARMA; segundo K1: `CTL ALARMA->MONITOREO` | | |
 | P32 | Timeout de sensores | Pausar tSensors en el depurador (o hacer que no arranque) > 3 s | `CTL MONITOREO->ALARMA causa=timeout`; la bomba queda bloqueada | | |
 | P33 | Pilas de tControl, tActuators y tLogger | Líneas `CTL/ACT/LOG pila libre=` tras 5 min | ≥ 25 % libre en cada una | | |
+
+---
+## Enlaces
+[[reto_4_os|Reto 4 OS]]

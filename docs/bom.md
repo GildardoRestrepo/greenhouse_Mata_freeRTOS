@@ -50,4 +50,5 @@ Detalle técnico de cada componente en [[propuesta]] §2 y §3.
 | Analizador lógico | 🗑️ no se usa | No está en la lista. La evidencia de preempción es por UART con marcas de tiempo (necesita el USB-TTL) o, sin él, con el depurador. |
 
 ## Enlaces
+[[reto_4_os|Reto 4 OS]]
 - [[propuesta]] · [[arquitectura]] · [[bitacora]]
